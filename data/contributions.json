@@ -1,22 +1,22 @@
 {
   "username": "swapnil-exxe",
-  "generated_at": "2026-11-28T15:34:34Z",
+  "generated_at": "2026-11-29T15:36:30Z",
   "range": {
-    "start": "2025-11-23",
+    "start": "2025-11-30",
+    "end": "2026-11-29"
+  },
+  "total_contributions": 1074,
+  "active_days": 86,
+  "avg_per_active_day": 12.5,
+  "current_streak": {
+    "length": 66,
+    "start": "2026-09-24",
     "end": "2026-11-28"
   },
-  "total_contributions": 1073,
-  "active_days": 85,
-  "avg_per_active_day": 12.6,
-  "current_streak": {
-    "length": 65,
-    "start": "2026-09-24",
-    "end": "2026-11-27"
-  },
   "longest_streak": {
-    "length": 65,
+    "length": 66,
     "start": "2026-09-24",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
     "date": "2026-09-13",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 64
+      "total": 65
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
