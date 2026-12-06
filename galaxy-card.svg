@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img">
+
+  <defs>
+    <linearGradient id="galaxy-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0a1029"/>
+      <stop offset="100%" stop-color="#0f1738"/>
+    </linearGradient>
+    <radialGradient id="galaxy-glow" cx="74%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="galaxy-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="galaxy-inner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090e24" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#060a1a" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <style>
+
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes corePulse { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+    .galaxy-spin { transform-origin: 575px 190px; animation: spinSlow 48s linear infinite; }
+    .core { animation: corePulse 3s ease-in-out infinite; }
+    
+  </style>
+  <rect x="1" y="1" width="858" height="358" rx="18" fill="url(#galaxy-bg)" stroke="url(#galaxy-border)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="858" height="358" rx="18" fill="url(#galaxy-glow)"/>
+  <text x="34" y="48" fill="#818cf8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2.2">REPO GALAXY</text>
+  <text x="34" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">@swapnil-exxe</text>
+  <text x="34" y="108" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">0 stars · 15 repositories · 5 featured</text>
+  <text x="34" y="130" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Curated projects orbiting in the cosmic stack.</text>
+  <text x="34" y="182" fill="#818cf8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">ARMS</text>
+  <circle cx="42" cy="206" r="4.5" fill="#facc15"/>
+  <text x="56" y="210" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">JavaScript</text>
+  <text x="235" y="210" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">40%</text>
+  <circle cx="42" cy="230" r="4.5" fill="#38bdf8"/>
+  <text x="56" y="234" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python</text>
+  <text x="235" y="234" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">40%</text>
+  <circle cx="42" cy="254" r="4.5" fill="#60a5fa"/>
+  <text x="56" y="258" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">TypeScript</text>
+  <text x="235" y="258" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">13%</text>
+  <circle cx="42" cy="278" r="4.5" fill="#fb923c"/>
+  <text x="56" y="282" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Jupyter Notebook</text>
+  <text x="235" y="282" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">7%</text>
+  <g class="galaxy-spin">
+    <circle cx="587.2" cy="190.6" r="1.4" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="577.7" cy="206.2" r="1.9" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 0.25s infinite;"/>
+    <circle cx="557.9" cy="186.7" r="1.5" fill="#c084fc" style="animation: twinkle 3.2s ease-in-out 0.50s infinite;"/>
+    <circle cx="572.5" cy="177.1" r="1.7" fill="#818cf8" style="animation: twinkle 3.7s ease-in-out 0.75s infinite;"/>
+    <circle cx="598.9" cy="189.0" r="1.8" fill="#facc15" style="animation: twinkle 4.2s ease-in-out 1.00s infinite;"/>
+    <circle cx="568.3" cy="204.6" r="1.8" fill="#38bdf8" style="animation: twinkle 2.2s ease-in-out 1.25s infinite;"/>
+    <circle cx="553.5" cy="184.1" r="2.0" fill="#c084fc" style="animation: twinkle 2.7s ease-in-out 1.50s infinite;"/>
+    <circle cx="588.0" cy="173.3" r="1.2" fill="#818cf8" style="animation: twinkle 3.2s ease-in-out 1.75s infinite;"/>
+    <circle cx="602.4" cy="200.9" r="1.1" fill="#facc15" style="animation: twinkle 3.7s ease-in-out 2.00s infinite;"/>
+    <circle cx="568.0" cy="215.3" r="1.8" fill="#38bdf8" style="animation: twinkle 4.2s ease-in-out 2.25s infinite;"/>
+    <circle cx="538.6" cy="175.9" r="1.7" fill="#c084fc" style="animation: twinkle 2.2s ease-in-out 2.50s infinite;"/>
+    <circle cx="600.6" cy="173.2" r="1.7" fill="#818cf8" style="animation: twinkle 2.7s ease-in-out 2.75s infinite;"/>
+    <circle cx="610.0" cy="206.2" r="2.1" fill="#facc15" style="animation: twinkle 3.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="549.2" cy="213.3" r="1.1" fill="#38bdf8" style="animation: twinkle 3.7s ease-in-out 0.25s infinite;"/>
+    <circle cx="536.8" cy="180.5" r="1.1" fill="#c084fc" style="animation: twinkle 4.2s ease-in-out 0.50s infinite;"/>
+    <circle cx="592.0" cy="169.4" r="1.4" fill="#818cf8" style="animation: twinkle 2.2s ease-in-out 0.75s infinite;"/>
+    <circle cx="610.1" cy="207.1" r="1.5" fill="#facc15" style="animation: twinkle 2.7s ease-in-out 1.00s infinite;"/>
+    <circle cx="553.3" cy="213.1" r="2.2" fill="#38bdf8" style="animation: twinkle 3.2s ease-in-out 1.25s infinite;"/>
+    <circle cx="536.8" cy="168.4" r="1.2" fill="#c084fc" style="animation: twinkle 3.7s ease-in-out 1.50s infinite;"/>
+    <circle cx="610.0" cy="172.4" r="1.5" fill="#818cf8" style="animation: twinkle 4.2s ease-in-out 1.75s infinite;"/>
+    <circle cx="604.2" cy="218.1" r="1.7" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 2.00s infinite;"/>
+    <circle cx="526.6" cy="212.4" r="2.0" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 2.25s infinite;"/>
+    <circle cx="537.2" cy="172.8" r="1.4" fill="#c084fc" style="animation: twinkle 3.2s ease-in-out 2.50s infinite;"/>
+    <circle cx="610.0" cy="167.1" r="2.2" fill="#818cf8" style="animation: twinkle 3.7s ease-in-out 2.75s infinite;"/>
+    <circle cx="600.8" cy="218.8" r="1.9" fill="#facc15" style="animation: twinkle 4.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="522.9" cy="216.0" r="1.6" fill="#38bdf8" style="animation: twinkle 2.2s ease-in-out 0.25s infinite;"/>
+    <circle cx="535.4" cy="165.8" r="1.7" fill="#c084fc" style="animation: twinkle 2.7s ease-in-out 0.50s infinite;"/>
+    <circle cx="623.9" cy="165.0" r="2.2" fill="#818cf8" style="animation: twinkle 3.2s ease-in-out 0.75s infinite;"/>
+    <circle cx="609.7" cy="218.1" r="2.3" fill="#facc15" style="animation: twinkle 3.7s ease-in-out 1.00s infinite;"/>
+    <circle cx="524.2" cy="207.0" r="1.1" fill="#38bdf8" style="animation: twinkle 4.2s ease-in-out 1.25s infinite;"/>
+    <circle cx="528.7" cy="159.6" r="2.0" fill="#c084fc" style="animation: twinkle 2.2s ease-in-out 1.50s infinite;"/>
+    <circle cx="628.0" cy="172.7" r="1.5" fill="#818cf8" style="animation: twinkle 2.7s ease-in-out 1.75s infinite;"/>
+    <circle cx="586.5" cy="230.4" r="2.3" fill="#facc15" style="animation: twinkle 3.2s ease-in-out 2.00s infinite;"/>
+    <circle cx="513.8" cy="197.5" r="1.9" fill="#38bdf8" style="animation: twinkle 3.7s ease-in-out 2.25s infinite;"/>
+    <circle cx="554.6" cy="149.2" r="1.3" fill="#c084fc" style="animation: twinkle 4.2s ease-in-out 2.50s infinite;"/>
+    <circle cx="639.5" cy="179.6" r="1.6" fill="#818cf8" style="animation: twinkle 2.2s ease-in-out 2.75s infinite;"/>
+    <circle cx="603.7" cy="235.6" r="2.1" fill="#facc15" style="animation: twinkle 2.7s ease-in-out 0.00s infinite;"/>
+    <circle cx="504.9" cy="208.3" r="1.2" fill="#38bdf8" style="animation: twinkle 3.2s ease-in-out 0.25s infinite;"/>
+    <circle cx="572.2" cy="140.9" r="1.4" fill="#c084fc" style="animation: twinkle 3.7s ease-in-out 0.50s infinite;"/>
+    <circle cx="655.5" cy="182.7" r="1.2" fill="#818cf8" style="animation: twinkle 4.2s ease-in-out 0.75s infinite;"/>
+    <circle cx="579.7" cy="236.9" r="2.0" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 1.00s infinite;"/>
+    <circle cx="503.4" cy="196.6" r="1.4" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 1.25s infinite;"/>
+    <circle cx="538.1" cy="141.9" r="2.1" fill="#c084fc" style="animation: twinkle 3.2s ease-in-out 1.50s infinite;"/>
+    <circle cx="655.7" cy="193.1" r="1.1" fill="#818cf8" style="animation: twinkle 3.7s ease-in-out 1.75s infinite;"/>
+    <circle cx="563.6" cy="243.9" r="1.1" fill="#facc15" style="animation: twinkle 4.2s ease-in-out 2.00s infinite;"/>
+    <circle cx="496.4" cy="193.1" r="2.0" fill="#38bdf8" style="animation: twinkle 2.2s ease-in-out 2.25s infinite;"/>
+    <circle cx="584.4" cy="143.5" r="1.6" fill="#c084fc" style="animation: twinkle 2.7s ease-in-out 2.50s infinite;"/>
+    <circle cx="660.0" cy="191.1" r="2.1" fill="#818cf8" style="animation: twinkle 3.2s ease-in-out 2.75s infinite;"/>
+    <circle cx="576.6" cy="239.1" r="1.7" fill="#facc15" style="animation: twinkle 3.7s ease-in-out 0.00s infinite;"/>
+    <circle cx="490.1" cy="181.1" r="1.4" fill="#38bdf8" style="animation: twinkle 4.2s ease-in-out 0.25s infinite;"/>
+    <circle cx="608.6" cy="138.2" r="1.6" fill="#c084fc" style="animation: twinkle 2.2s ease-in-out 0.50s infinite;"/>
+    <circle cx="661.6" cy="195.9" r="1.3" fill="#818cf8" style="animation: twinkle 2.7s ease-in-out 0.75s infinite;"/>
+    <circle cx="570.6" cy="246.0" r="1.3" fill="#facc15" style="animation: twinkle 3.2s ease-in-out 1.00s infinite;"/>
+    <circle cx="486.3" cy="189.6" r="1.8" fill="#38bdf8" style="animation: twinkle 3.7s ease-in-out 1.25s infinite;"/>
+    <circle cx="579.2" cy="129.2" r="2.1" fill="#c084fc" style="animation: twinkle 4.2s ease-in-out 1.50s infinite;"/>
+    <circle cx="669.2" cy="188.9" r="1.9" fill="#818cf8" style="animation: twinkle 2.2s ease-in-out 1.75s infinite;"/>
+    <circle cx="566.9" cy="243.7" r="2.2" fill="#facc15" style="animation: twinkle 2.7s ease-in-out 2.00s infinite;"/>
+    <circle cx="478.9" cy="172.0" r="2.0" fill="#38bdf8" style="animation: twinkle 3.2s ease-in-out 2.25s infinite;"/>
+    <circle cx="619.3" cy="140.3" r="1.1" fill="#c084fc" style="animation: twinkle 3.7s ease-in-out 2.50s infinite;"/>
+    <circle cx="673.2" cy="206.9" r="1.6" fill="#818cf8" style="animation: twinkle 4.2s ease-in-out 2.75s infinite;"/>
+    <circle cx="524.4" cy="245.3" r="2.3" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="471.8" cy="180.5" r="1.4" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 0.25s infinite;"/>
+    <circle cx="634.2" cy="141.6" r="1.2" fill="#c084fc" style="animation: twinkle 3.2s ease-in-out 0.50s infinite;"/>
+    <circle cx="673.4" cy="214.6" r="1.4" fill="#818cf8" style="animation: twinkle 3.7s ease-in-out 0.75s infinite;"/>
+    <circle cx="537.3" cy="254.4" r="1.6" fill="#facc15" style="animation: twinkle 4.2s ease-in-out 1.00s infinite;"/>
+    <circle cx="488.9" cy="148.7" r="1.1" fill="#38bdf8" style="animation: twinkle 2.2s ease-in-out 1.25s infinite;"/>
+    <circle cx="660.0" cy="142.3" r="2.3" fill="#c084fc" style="animation: twinkle 2.7s ease-in-out 1.50s infinite;"/>
+    <circle cx="659.9" cy="238.9" r="1.2" fill="#818cf8" style="animation: twinkle 3.2s ease-in-out 1.75s infinite;"/>
+    <circle cx="516.5" cy="243.1" r="1.5" fill="#facc15" style="animation: twinkle 3.7s ease-in-out 2.00s infinite;"/>
+    <circle cx="468.5" cy="167.4" r="2.3" fill="#38bdf8" style="animation: twinkle 4.2s ease-in-out 2.25s infinite;"/>
+    <circle cx="633.1" cy="128.0" r="1.6" fill="#c084fc" style="animation: twinkle 2.2s ease-in-out 2.50s infinite;"/>
+    <circle cx="678.9" cy="231.8" r="2.3" fill="#818cf8" style="animation: twinkle 2.7s ease-in-out 2.75s infinite;"/>
+    <circle cx="494.5" cy="243.9" r="1.2" fill="#facc15" style="animation: twinkle 3.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="467.8" cy="148.4" r="1.8" fill="#38bdf8" style="animation: twinkle 3.7s ease-in-out 0.25s infinite;"/>
+    <circle cx="661.6" cy="137.1" r="1.1" fill="#c084fc" style="animation: twinkle 4.2s ease-in-out 0.50s infinite;"/>
+    <circle cx="660.0" cy="241.1" r="2.1" fill="#818cf8" style="animation: twinkle 2.2s ease-in-out 0.75s infinite;"/>
+    <circle cx="500.8" cy="253.3" r="1.1" fill="#facc15" style="animation: twinkle 2.7s ease-in-out 1.00s infinite;"/>
+    <circle cx="473.0" cy="146.6" r="1.9" fill="#38bdf8" style="animation: twinkle 3.2s ease-in-out 1.25s infinite;"/>
+    <circle cx="650.7" cy="137.1" r="2.2" fill="#c084fc" style="animation: twinkle 3.7s ease-in-out 1.50s infinite;"/>
+    <circle cx="671.8" cy="239.2" r="1.8" fill="#818cf8" style="animation: twinkle 4.2s ease-in-out 1.75s infinite;"/>
+    <circle cx="477.7" cy="239.7" r="1.7" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 2.00s infinite;"/>
+    <circle cx="525.5" cy="124.5" r="1.9" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 2.25s infinite;"/>
+    <circle cx="667.0" cy="138.1" r="1.9" fill="#c084fc" style="animation: twinkle 3.2s ease-in-out 2.50s infinite;"/>
+    <circle cx="659.1" cy="245.9" r="2.0" fill="#818cf8" style="animation: twinkle 3.7s ease-in-out 2.75s infinite;"/>
+    <circle cx="484.4" cy="245.4" r="2.3" fill="#facc15" style="animation: twinkle 4.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="541.1" cy="120.0" r="1.3" fill="#38bdf8" style="animation: twinkle 2.2s ease-in-out 0.25s infinite;"/>
+    <circle cx="688.7" cy="139.6" r="2.1" fill="#c084fc" style="animation: twinkle 2.7s ease-in-out 0.50s infinite;"/>
+    <circle cx="612.7" cy="264.0" r="1.2" fill="#818cf8" style="animation: twinkle 3.2s ease-in-out 0.75s infinite;"/>
+    <circle cx="439.4" cy="212.9" r="1.8" fill="#facc15" style="animation: twinkle 3.7s ease-in-out 1.00s infinite;"/>
+    <circle cx="550.5" cy="109.7" r="1.0" fill="#38bdf8" style="animation: twinkle 4.2s ease-in-out 1.25s infinite;"/>
+    <circle cx="706.9" cy="171.1" r="1.9" fill="#c084fc" style="animation: twinkle 2.2s ease-in-out 1.50s infinite;"/>
+    <circle cx="594.9" cy="266.3" r="1.2" fill="#818cf8" style="animation: twinkle 2.7s ease-in-out 1.75s infinite;"/>
+    <circle cx="456.2" cy="235.8" r="1.4" fill="#facc15" style="animation: twinkle 3.2s ease-in-out 2.00s infinite;"/>
+    <circle cx="533.6" cy="108.6" r="1.3" fill="#38bdf8" style="animation: twinkle 3.7s ease-in-out 2.25s infinite;"/>
+    <circle cx="710.6" cy="170.6" r="1.6" fill="#c084fc" style="animation: twinkle 4.2s ease-in-out 2.50s infinite;"/>
+    <circle cx="585.0" cy="277.3" r="1.1" fill="#818cf8" style="animation: twinkle 2.2s ease-in-out 2.75s infinite;"/>
+    <circle cx="439.6" cy="215.0" r="1.0" fill="#facc15" style="animation: twinkle 2.7s ease-in-out 0.00s infinite;"/>
+    <circle cx="561.5" cy="103.9" r="1.3" fill="#38bdf8" style="animation: twinkle 3.2s ease-in-out 0.25s infinite;"/>
+    <circle cx="724.1" cy="183.0" r="1.6" fill="#c084fc" style="animation: twinkle 3.7s ease-in-out 0.50s infinite;"/>
+    <circle cx="638.7" cy="263.0" r="2.1" fill="#818cf8" style="animation: twinkle 4.2s ease-in-out 0.75s infinite;"/>
+    <circle cx="423.6" cy="184.7" r="2.1" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 1.00s infinite;"/>
+    <circle cx="561.3" cy="106.7" r="1.2" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 1.25s infinite;"/>
+    <circle cx="731.6" cy="169.5" r="2.0" fill="#c084fc" style="animation: twinkle 3.2s ease-in-out 1.50s infinite;"/>
+    <circle cx="557.0" cy="282.6" r="1.3" fill="#818cf8" style="animation: twinkle 3.7s ease-in-out 1.75s infinite;"/>
+    <circle cx="430.4" cy="207.4" r="2.0" fill="#facc15" style="animation: twinkle 4.2s ease-in-out 2.00s infinite;"/>
+    <circle cx="601.9" cy="102.3" r="1.8" fill="#38bdf8" style="animation: twinkle 2.2s ease-in-out 2.25s infinite;"/>
+    <circle cx="736.9" cy="170.3" r="2.1" fill="#c084fc" style="animation: twinkle 2.7s ease-in-out 2.50s infinite;"/>
+    <circle cx="530.1" cy="281.1" r="2.1" fill="#818cf8" style="animation: twinkle 3.2s ease-in-out 2.75s infinite;"/>
+    <circle cx="415.3" cy="211.6" r="1.4" fill="#facc15" style="animation: twinkle 3.7s ease-in-out 0.00s infinite;"/>
+    <circle cx="624.4" cy="98.4" r="2.1" fill="#38bdf8" style="animation: twinkle 4.2s ease-in-out 0.25s infinite;"/>
+    <circle cx="727.1" cy="213.2" r="2.0" fill="#c084fc" style="animation: twinkle 2.2s ease-in-out 0.50s infinite;"/>
+    <circle cx="593.6" cy="287.3" r="2.1" fill="#818cf8" style="animation: twinkle 2.7s ease-in-out 0.75s infinite;"/>
+    <circle cx="405.1" cy="192.0" r="1.6" fill="#facc15" style="animation: twinkle 3.2s ease-in-out 1.00s infinite;"/>
+    <circle cx="583.6" cy="91.8" r="1.3" fill="#38bdf8" style="animation: twinkle 3.7s ease-in-out 1.25s infinite;"/>
+    <circle cx="734.8" cy="182.4" r="1.4" fill="#c084fc" style="animation: twinkle 4.2s ease-in-out 1.50s infinite;"/>
+    <circle cx="504.3" cy="282.9" r="1.4" fill="#818cf8" style="animation: twinkle 2.2s ease-in-out 1.75s infinite;"/>
+    <circle cx="416.7" cy="160.5" r="2.3" fill="#facc15" style="animation: twinkle 2.7s ease-in-out 2.00s infinite;"/>
+    <circle cx="623.9" cy="91.6" r="1.1" fill="#38bdf8" style="animation: twinkle 3.2s ease-in-out 2.25s infinite;"/>
+    <circle cx="715.4" cy="239.2" r="2.3" fill="#c084fc" style="animation: twinkle 3.7s ease-in-out 2.50s infinite;"/>
+    <circle cx="546.1" cy="283.1" r="1.6" fill="#818cf8" style="animation: twinkle 4.2s ease-in-out 2.75s infinite;"/>
+    <circle cx="423.6" cy="146.7" r="1.8" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="636.0" cy="97.7" r="1.7" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 0.25s infinite;"/>
+    <circle cx="748.3" cy="214.9" r="1.0" fill="#c084fc" style="animation: twinkle 3.2s ease-in-out 0.50s infinite;"/>
+    <circle cx="468.9" cy="271.3" r="1.9" fill="#818cf8" style="animation: twinkle 3.7s ease-in-out 0.75s infinite;"/>
+    <circle cx="423.1" cy="134.3" r="1.5" fill="#facc15" style="animation: twinkle 4.2s ease-in-out 1.00s infinite;"/>
+    <circle cx="613.5" cy="88.1" r="1.4" fill="#38bdf8" style="animation: twinkle 2.2s ease-in-out 1.25s infinite;"/>
+    <circle cx="747.6" cy="229.2" r="1.9" fill="#c084fc" style="animation: twinkle 2.7s ease-in-out 1.50s infinite;"/>
+    <circle cx="507.5" cy="283.9" r="1.5" fill="#818cf8" style="animation: twinkle 3.2s ease-in-out 1.75s infinite;"/>
+    <circle cx="417.3" cy="143.4" r="1.2" fill="#facc15" style="animation: twinkle 3.7s ease-in-out 2.00s infinite;"/>
+    <circle cx="667.7" cy="94.1" r="1.9" fill="#38bdf8" style="animation: twinkle 4.2s ease-in-out 2.25s infinite;"/>
+    <circle cx="703.8" cy="266.9" r="1.4" fill="#c084fc" style="animation: twinkle 2.2s ease-in-out 2.50s infinite;"/>
+    <circle cx="472.2" cy="271.5" r="1.4" fill="#818cf8" style="animation: twinkle 2.7s ease-in-out 2.75s infinite;"/>
+    <circle cx="419.4" cy="130.4" r="1.9" fill="#facc15" style="animation: twinkle 3.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="684.2" cy="103.8" r="1.3" fill="#38bdf8" style="animation: twinkle 3.7s ease-in-out 0.25s infinite;"/>
+    <circle cx="729.1" cy="258.8" r="2.0" fill="#c084fc" style="animation: twinkle 4.2s ease-in-out 0.50s infinite;"/>
+    <circle cx="486.2" cy="280.7" r="1.7" fill="#818cf8" style="animation: twinkle 2.2s ease-in-out 0.75s infinite;"/>
+    <circle cx="444.8" cy="113.1" r="2.1" fill="#facc15" style="animation: twinkle 2.7s ease-in-out 1.00s infinite;"/>
+    <circle cx="725.3" cy="119.5" r="1.3" fill="#38bdf8" style="animation: twinkle 3.2s ease-in-out 1.25s infinite;"/>
+    <circle cx="725.5" cy="249.7" r="1.3" fill="#c084fc" style="animation: twinkle 3.7s ease-in-out 1.50s infinite;"/>
+    <circle cx="434.7" cy="271.5" r="1.1" fill="#818cf8" style="animation: twinkle 4.2s ease-in-out 1.75s infinite;"/>
+    <circle cx="434.3" cy="111.2" r="1.3" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 2.00s infinite;"/>
+    <circle cx="733.7" cy="125.0" r="1.3" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 2.25s infinite;"/>
+    <circle cx="682.8" cy="277.7" r="2.0" fill="#c084fc" style="animation: twinkle 3.2s ease-in-out 2.50s infinite;"/>
+    <circle cx="411.4" cy="245.0" r="1.6" fill="#818cf8" style="animation: twinkle 3.7s ease-in-out 2.75s infinite;"/>
+    <circle cx="421.6" cy="110.3" r="1.7" fill="#facc15" style="animation: twinkle 4.2s ease-in-out 0.00s infinite;"/>
+    <circle cx="698.2" cy="103.5" r="2.1" fill="#38bdf8" style="animation: twinkle 2.2s ease-in-out 0.25s infinite;"/>
+    <circle cx="696.5" cy="285.6" r="1.9" fill="#c084fc" style="animation: twinkle 2.7s ease-in-out 0.50s infinite;"/>
+    <circle cx="381.9" cy="225.7" r="2.2" fill="#818cf8" style="animation: twinkle 3.2s ease-in-out 0.75s infinite;"/>
+    <circle cx="506.7" cy="79.1" r="1.9" fill="#facc15" style="animation: twinkle 3.7s ease-in-out 1.00s infinite;"/>
+    <circle cx="755.2" cy="128.6" r="1.7" fill="#38bdf8" style="animation: twinkle 4.2s ease-in-out 1.25s infinite;"/>
+  </g>
+  <ellipse cx="575" cy="190" rx="48" ry="26" fill="#6366f1" fill-opacity="0.18" class="core"/>
+  <ellipse cx="575" cy="190" rx="24" ry="13" fill="#38bdf8" fill-opacity="0.28" class="core"/>
+  <circle cx="575" cy="190" r="5.5" fill="#ffffff" class="core"/>
+  <circle cx="480" cy="128" r="8" fill="#38bdf8" fill-opacity="0.22" class="core"/>
+  <circle cx="480" cy="128" r="4" fill="#38bdf8" stroke="#ffffff" stroke-width="1"/>
+  <text x="468" y="132" text-anchor="end" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">MPLADS-AI-Command-Center</text>
+  <circle cx="675" cy="134" r="8" fill="#facc15" fill-opacity="0.22" class="core"/>
+  <circle cx="675" cy="134" r="4" fill="#facc15" stroke="#ffffff" stroke-width="1"/>
+  <text x="687" y="138" text-anchor="start" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">LOOP</text>
+  <circle cx="465" cy="224" r="8" fill="#facc15" fill-opacity="0.22" class="core"/>
+  <circle cx="465" cy="224" r="4" fill="#facc15" stroke="#ffffff" stroke-width="1"/>
+  <text x="453" y="228" text-anchor="end" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ShelfLife</text>
+  <circle cx="690" cy="232" r="8" fill="#60a5fa" fill-opacity="0.22" class="core"/>
+  <circle cx="690" cy="232" r="4" fill="#60a5fa" stroke="#ffffff" stroke-width="1"/>
+  <text x="702" y="236" text-anchor="start" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Al-Voice-Cloning-Detection</text>
+  <circle cx="565" cy="282" r="8" fill="#facc15" fill-opacity="0.22" class="core"/>
+  <circle cx="565" cy="282" r="4" fill="#facc15" stroke="#ffffff" stroke-width="1"/>
+  <text x="565" y="300" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">apex-fitness</text>
+</svg>

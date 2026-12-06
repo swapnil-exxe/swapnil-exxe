@@ -1,129 +1,88 @@
 {
   "username": "swapnil-exxe",
-  "name": "Swapnil",
-  "bio": "",
+  "name": "Swapnil Patil",
+  "headline": "B.Tech CSE @ SPIT \u00b7 Full-Stack & AI/ML Builder",
+  "highlights": "SIH 2025 & 2026 \u00b7 Adobe Hackathon \u00b7 Amazon ML Challenge \u00b7 Oracle AI Certified",
+  "email": "swapni15x@gmail.com",
   "public_repos": 15,
   "followers": 12,
   "total_stars": 0,
   "top_languages": [
-    "JavaScript",
     "Python",
     "TypeScript",
-    "Jupyter Notebook"
+    "React",
+    "FastAPI",
+    "Java"
+  ],
+  "language_breakdown": [
+    {
+      "name": "JavaScript",
+      "pct": 40
+    },
+    {
+      "name": "Python",
+      "pct": 40
+    },
+    {
+      "name": "TypeScript",
+      "pct": 13
+    },
+    {
+      "name": "Jupyter Notebook",
+      "pct": 7
+    }
   ],
   "landmarks": [
     {
-      "name": "swapnil-exxe",
-      "description": "No description provided.",
+      "name": "MPLADS-AI-Command-Center",
+      "repo": "MPLADS-AI-Command-Center-AI-Powered-Government-Analytics-Platform",
+      "description": "SIH 2026 national governance analytics platform processing 98,825 works with 4 ML engines & FastAPI.",
       "language": "Python",
-      "primary_pct": 100,
-      "languages": [
-        {
-          "name": "Python",
-          "pct": 100.0
-        }
-      ],
+      "primary_pct": 56,
       "stars": 0,
-      "updated_at": "2026-12-06T05:31:20Z",
-      "updated_rel": "1m ago",
-      "url": "https://github.com/swapnil-exxe/swapnil-exxe"
+      "updated_rel": "updated 2mo ago",
+      "url": "https://github.com/swapnil-exxe/MPLADS-AI-Command-Center-AI-Powered-Government-Analytics-Platform"
     },
     {
-      "name": "GYM-",
-      "description": "No description provided.",
+      "name": "LOOP",
+      "repo": "LOOP",
+      "description": "Full-stack placements & stories hub scaled to 100+ students with verified journeys & MongoDB admin.",
+      "language": "JavaScript",
+      "primary_pct": 94,
+      "stars": 0,
+      "updated_rel": "Live",
+      "url": "https://github.com/swapnil-exxe/LOOP"
+    },
+    {
+      "name": "ShelfLife",
+      "repo": "ShelfLife",
+      "description": "Hackathon-winning AI bookmarking & curation engine with visual decay & real-time WebSocket collab.",
       "language": "JavaScript",
       "primary_pct": 92,
-      "languages": [
-        {
-          "name": "JavaScript",
-          "pct": 92.4
-        },
-        {
-          "name": "HTML",
-          "pct": 4.1
-        },
-        {
-          "name": "CSS",
-          "pct": 2.0
-        },
-        {
-          "name": "Java",
-          "pct": 0.9
-        },
-        {
-          "name": "Nix",
-          "pct": 0.3
-        },
-        {
-          "name": "Python",
-          "pct": 0.2
-        },
-        {
-          "name": "Dockerfile",
-          "pct": 0.1
-        },
-        {
-          "name": "Swift",
-          "pct": 0.1
-        },
-        {
-          "name": "Go Template",
-          "pct": 0.0
-        },
-        {
-          "name": "Shell",
-          "pct": 0.0
-        },
-        {
-          "name": "Ruby",
-          "pct": 0.0
-        },
-        {
-          "name": "Objective-C",
-          "pct": 0.0
-        }
-      ],
       "stars": 0,
-      "updated_at": "2026-12-01T12:59:10Z",
-      "updated_rel": "4d ago",
-      "url": "https://github.com/swapnil-exxe/GYM-"
+      "updated_rel": "updated 2mo ago",
+      "url": "https://github.com/swapnil-exxe/ShelfLife"
     },
     {
-      "name": "Code-Blooded",
-      "description": "No description provided.",
-      "language": "Python",
-      "primary_pct": 100,
-      "languages": [
-        {
-          "name": "Python",
-          "pct": 100.0
-        }
-      ],
+      "name": "Al-Voice-Cloning-Detection",
+      "repo": "Al-Voice-Cloning-Detection",
+      "description": "AI voice cloning detection system built with TypeScript and ML audio authenticity analysis.",
+      "language": "TypeScript",
+      "primary_pct": 50,
       "stars": 0,
-      "updated_at": "2026-11-17T13:08:03Z",
-      "updated_rel": "18d ago",
-      "url": "https://github.com/swapnil-exxe/Code-Blooded"
+      "updated_rel": "updated 2mo ago",
+      "url": "https://github.com/swapnil-exxe/Al-Voice-Cloning-Detection"
     },
     {
-      "name": "CNS-Group1-DecisionTree",
-      "description": "No description provided.",
-      "language": "Python",
-      "primary_pct": 90,
-      "languages": [
-        {
-          "name": "Python",
-          "pct": 90.3
-        },
-        {
-          "name": "Jupyter Notebook",
-          "pct": 9.7
-        }
-      ],
+      "name": "apex-fitness",
+      "repo": "apex-fitness",
+      "description": "Full-stack fitness tracking & workout analytics web app with interactive progress dashboards.",
+      "language": "JavaScript",
+      "primary_pct": 92,
       "stars": 0,
-      "updated_at": "2026-11-17T08:54:48Z",
-      "updated_rel": "18d ago",
-      "url": "https://github.com/swapnil-exxe/CNS-Group1-DecisionTree"
+      "updated_rel": "updated 1mo ago",
+      "url": "https://github.com/swapnil-exxe/apex-fitness"
     }
   ],
-  "generated_at": "2026-12-06T05:31:38Z"
+  "generated_at": "2026-12-06T05:39:27Z"
 }
