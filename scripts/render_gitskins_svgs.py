@@ -339,9 +339,9 @@ def render_city(contrib):
     style = """
     @keyframes rise {
       0% { opacity: 0.08; transform: translateY(28px) scaleY(0.05); }
-      26% { opacity: 1; transform: translateY(0) scaleY(1); }
-      76% { opacity: 1; transform: translateY(0) scaleY(1); }
-      94%, 100% { opacity: 0.08; transform: translateY(28px) scaleY(0.05); }
+      15% { opacity: 1; transform: translateY(0) scaleY(1); }
+      86% { opacity: 1; transform: translateY(0) scaleY(1); }
+      97%, 100% { opacity: 0.08; transform: translateY(28px) scaleY(0.05); }
     }
     @keyframes beacon {
       0%, 100% { opacity: 0.35; r: 2.6; }
@@ -350,7 +350,7 @@ def render_city(contrib):
     .bldg {
       transform-box: fill-box;
       transform-origin: center bottom;
-      animation: rise 10s cubic-bezier(0.25, 1, 0.35, 1) infinite;
+      animation: rise 14s cubic-bezier(0.25, 1, 0.35, 1) infinite;
     }
     .beacon { animation: beacon 2.2s ease-in-out infinite; }
     """
