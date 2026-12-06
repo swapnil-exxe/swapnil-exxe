@@ -1,39 +1,37 @@
-<div align="center">
+<p align="center">
+  <img src="./hero-card.svg" width="860" alt="Swapnil (@swapnil-exxe) profile card" />
+</p>
 
-<!-- animated contribution graph: real data, boxes reveal cell by cell
-     (regenerated daily by .github/workflows/update-profile-art.yml) -->
+## The city I built this year
 
-<h3><code>swapnil@github ~ $ ./contributions.sh</code></h3>
+<p align="center">
+  <img src="./city-card.svg" width="860" alt="Swapnil's 3D contribution city — auto-refreshed daily" />
+</p>
 
-<img src="./contrib-heatmap.svg" width="860" alt="Swapnil's GitHub contribution graph — auto-refreshed daily" />
+<p align="center"><sub>Every building is a day; taller means more contributions.</sub></p>
 
-<br>
-<br>
+## Population
 
-<!-- ascii portrait (left) + streak/numbers card (right). both svgs are
-     840x880 so equal widths give equal heights.
-     portrait: python scripts/prep_photo.py <avatar.jpg> && python scripts/make_ascii_svg.py
-     stats:    python scripts/render_stats_svg.py (same daily workflow) -->
+<p align="center">
+  <img src="./signal-card.svg" width="860" alt="Profile Signal — live GitHub stats" />
+</p>
 
-<h3><code>swapnil@github ~ $ whoami</code></h3>
+## Landmarks
 
-<table>
-<tr>
-<td valign="top"><img src="./avi-ascii.svg" width="420" alt="Swapnil — ASCII portrait" /></td>
-<td valign="top"><img src="./stats.svg" width="420" alt="Swapnil's GitHub streak and contribution stats — auto-refreshed daily" /></td>
-</tr>
-</table>
+<p align="center">
+  <img src="./landmarks-card.svg" width="860" alt="Projects list — recent GitHub repositories" />
+</p>
 
-<br>
-<br>
+## Visit
 
-<h3><code>swapnil@github ~ $ ./links.sh</code></h3>
+<p align="center">
+  <a href="https://github.com/swapnil-exxe">
+    <img src="./visit-card.svg" width="860" alt="Visit @swapnil-exxe on GitHub" />
+  </a>
+</p>
 
-<p><b>Software Engineer · AI Builder</b></p>
+<p align="center">
+  <a href="https://github.com/swapnil-exxe">GitHub</a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-swapnil--exxe-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/swapnil-exxe)
-[![Email](https://img.shields.io/badge/Email-swapnil.patil24%40spit.ac.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swapnil.patil24@spit.ac.in)
-
-<br>
-
-</div>
+<p align="center"><sub>Swapnil · Contribution city</sub></p>

@@ -1,6 +1,6 @@
 name: Update profile art
 
-# Refreshes the contribution graph + stats card SVGs daily from real data.
+# Refreshes the Contribution City, Profile Signal, Landmarks, and Hero SVGs daily from real data.
 # Runs daily, plus whenever you push to main, plus on-demand.
 
 "on":
@@ -29,14 +29,14 @@ jobs:
       - name: Scrape real contribution data (no auth needed)
         run: python scripts/fetch_contributions.py
 
-      - name: Render animated contribution graph SVG
-        run: python scripts/render_heatmap_svg.py
+      - name: Fetch public GitHub profile and repo metadata
+        run: python scripts/fetch_profile.py
 
-      - name: Render streak / numbers card
-        run: python scripts/render_stats_svg.py
+      - name: Render Contribution City & profile card SVGs
+        run: python scripts/render_gitskins_svgs.py
 
       - name: Commit updated art
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: refresh contribution graph [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap.svg stats.svg"
+          commit_message: "chore: refresh contribution city [skip ci]"
+          file_pattern: "data/contributions.json data/profile.json hero-card.svg city-card.svg signal-card.svg landmarks-card.svg visit-card.svg"
