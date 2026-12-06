@@ -2,12 +2,6 @@
   <img src="./hero-card.svg" width="860" alt="Swapnil Patil (@swapnil-exxe) profile card" />
 </p>
 
-## Repo Galaxy
-
-<p align="center">
-  <img src="./galaxy-card.svg" width="860" alt="Swapnil Patil's animated Repo Galaxy" />
-</p>
-
 ## The city I built this year
 
 <p align="center">
@@ -16,16 +10,16 @@
 
 <p align="center"><sub>Every building is a day; taller means more contributions.</sub></p>
 
+## Repo Galaxy
+
+<p align="center">
+  <img src="./galaxy-card.svg" width="860" alt="Swapnil Patil's animated Repo Galaxy" />
+</p>
+
 ## Population
 
 <p align="center">
   <img src="./signal-card.svg" width="860" alt="Profile Signal — live GitHub stats" />
-</p>
-
-## Landmarks
-
-<p align="center">
-  <img src="./landmarks-card.svg" width="860" alt="Featured projects — MPLADS-AI-Command-Center, LOOP, ShelfLife, Al-Voice-Cloning-Detection, apex-fitness" />
 </p>
 
 ## Visit

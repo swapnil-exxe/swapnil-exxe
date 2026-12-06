@@ -39,4 +39,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh cosmic profile cards [skip ci]"
-          file_pattern: "data/contributions.json data/profile.json data/avatar_live.jpg hero-card.svg galaxy-card.svg city-card.svg signal-card.svg landmarks-card.svg visit-card.svg"
+          file_pattern: "data/contributions.json data/profile.json data/avatar_live.jpg hero-card.svg galaxy-card.svg city-card.svg signal-card.svg visit-card.svg"
