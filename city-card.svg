@@ -781,9 +781,9 @@
     <polygon points="716.0,321.8 722.8,325.8 716.0,329.7 709.2,325.8" fill="#6366f1" stroke="#121d42" stroke-width="0.35"/>
   </g>
   <g class="bldg" style="animation-delay: 1248ms;">
-    <polygon points="761.0,296.4 767.8,300.4 767.8,312.9 761.0,309.0" fill="#4338ca" stroke="#0a1026" stroke-width="0.35"/>
-    <polygon points="767.8,300.4 774.6,296.4 774.6,309.0 767.8,312.9" fill="#312e81" stroke="#0a1026" stroke-width="0.35"/>
-    <polygon points="767.8,292.5 774.6,296.4 767.8,300.4 761.0,296.4" fill="#6366f1" stroke="#121d42" stroke-width="0.35"/>
+    <polygon points="761.0,293.4 767.8,297.3 767.8,312.9 761.0,309.0" fill="#4338ca" stroke="#0a1026" stroke-width="0.35"/>
+    <polygon points="767.8,297.3 774.6,293.4 774.6,309.0 767.8,312.9" fill="#312e81" stroke="#0a1026" stroke-width="0.35"/>
+    <polygon points="767.8,289.5 774.6,293.4 767.8,297.3 761.0,293.4" fill="#6366f1" stroke="#121d42" stroke-width="0.35"/>
   </g>
   <text x="34" y="382" fill="#38bdf8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">@swapnil-exxe</text>
   <text x="34" y="399" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Animated isometric contribution skyline</text>
