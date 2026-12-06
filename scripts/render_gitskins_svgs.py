@@ -338,10 +338,10 @@ def render_city(contrib):
 
     style = """
     @keyframes rise {
-      0% { opacity: 0.12; transform: translateY(30px) scaleY(0.06); }
-      20% { opacity: 1; transform: translateY(-2px) scaleY(1.03); }
-      28%, 76% { opacity: 1; transform: translateY(0) scaleY(1); }
-      92%, 100% { opacity: 0.12; transform: translateY(30px) scaleY(0.06); }
+      0% { opacity: 0.08; transform: translateY(28px) scaleY(0.05); }
+      26% { opacity: 1; transform: translateY(0) scaleY(1); }
+      76% { opacity: 1; transform: translateY(0) scaleY(1); }
+      94%, 100% { opacity: 0.08; transform: translateY(28px) scaleY(0.05); }
     }
     @keyframes beacon {
       0%, 100% { opacity: 0.35; r: 2.6; }
@@ -350,9 +350,9 @@ def render_city(contrib):
     .bldg {
       transform-box: fill-box;
       transform-origin: center bottom;
-      animation: rise 8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation: rise 10s cubic-bezier(0.25, 1, 0.35, 1) infinite;
     }
-    .beacon { animation: beacon 1.8s ease-in-out infinite; }
+    .beacon { animation: beacon 2.2s ease-in-out infinite; }
     """
 
     first_dt = datetime.strptime(days[0]["date"], "%Y-%m-%d")
@@ -388,7 +388,7 @@ def render_city(contrib):
             count = cell["count"]
             bar_h = 0.0 if count == 0 else max(4.5, (count / max(1, max_count)) ** 0.65 * 98.0)
             tc, lc, rc = bar_colors(count, max_count)
-            delay_ms = wi * 18 + di * 14
+            delay_ms = wi * 22 + di * 15
             is_peak = cell["date"] == best_date and count > 0
             bars.append(iso_bar(cx, cy, dx * 0.92, dy * 0.92, bar_h, tc, lc, rc, delay_ms, is_peak))
 
