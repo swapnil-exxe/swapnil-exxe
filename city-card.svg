@@ -36,7 +36,7 @@
     .bldg {
       transform-box: fill-box;
       transform-origin: center bottom;
-      animation: rise 5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation: rise 8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
     }
     .beacon { animation: beacon 1.8s ease-in-out infinite; }
     
