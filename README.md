@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👨‍💻 I'm Swapnil</h1>
 
 <p align="center">
-  <img src="./banner.png" width="860" alt="Hey, I'm Swapnil" />
+  <img src="./banner.gif" width="860" alt="Hey, I'm Swapnil" />
 </p>
 
 ## The city I built this year
