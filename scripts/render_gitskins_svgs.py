@@ -339,9 +339,9 @@ def render_city(contrib):
     style = """
     @keyframes rise {
       0% { opacity: 0.08; transform: translateY(28px) scaleY(0.05); }
-      15% { opacity: 1; transform: translateY(0) scaleY(1); }
-      86% { opacity: 1; transform: translateY(0) scaleY(1); }
-      97%, 100% { opacity: 0.08; transform: translateY(28px) scaleY(0.05); }
+      22% { opacity: 1; transform: translateY(0) scaleY(1); }
+      82% { opacity: 1; transform: translateY(0) scaleY(1); }
+      96%, 100% { opacity: 0.08; transform: translateY(28px) scaleY(0.05); }
     }
     @keyframes beacon {
       0%, 100% { opacity: 0.35; r: 2.6; }
@@ -350,9 +350,9 @@ def render_city(contrib):
     .bldg {
       transform-box: fill-box;
       transform-origin: center bottom;
-      animation: rise 14s cubic-bezier(0.25, 1, 0.35, 1) infinite;
+      animation: rise 20s cubic-bezier(0.25, 1, 0.35, 1) infinite;
     }
-    .beacon { animation: beacon 2.2s ease-in-out infinite; }
+    .beacon { animation: beacon 2.4s ease-in-out infinite; }
     """
 
     first_dt = datetime.strptime(days[0]["date"], "%Y-%m-%d")
@@ -388,7 +388,7 @@ def render_city(contrib):
             count = cell["count"]
             bar_h = 0.0 if count == 0 else max(4.5, (count / max(1, max_count)) ** 0.65 * 98.0)
             tc, lc, rc = bar_colors(count, max_count)
-            delay_ms = wi * 22 + di * 15
+            delay_ms = wi * 55 + di * 35
             is_peak = cell["date"] == best_date and count > 0
             bars.append(iso_bar(cx, cy, dx * 0.92, dy * 0.92, bar_h, tc, lc, rc, delay_ms, is_peak))
 
