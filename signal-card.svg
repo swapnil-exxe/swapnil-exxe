@@ -34,9 +34,9 @@
   <rect x="50" y="170" width="9.4" height="5" rx="2.5" fill="#34d399"/>
   <rect x="236" y="84" width="188" height="108" rx="12" fill="#07191d" fill-opacity="0.85" stroke="#1e5e58" stroke-width="1"/>
   <text x="252" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Contributions</text>
-  <text x="252" y="152" fill="#a78bfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800">1,080</text>
+  <text x="252" y="152" fill="#a78bfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800">1,081</text>
   <rect x="252" y="170" width="156" height="5" rx="2.5" fill="#18383d"/>
-  <rect x="252" y="170" width="112.3" height="5" rx="2.5" fill="#a78bfa"/>
+  <rect x="252" y="170" width="112.4" height="5" rx="2.5" fill="#a78bfa"/>
   <rect x="438" y="84" width="188" height="108" rx="12" fill="#07191d" fill-opacity="0.85" stroke="#1e5e58" stroke-width="1"/>
   <text x="454" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Repos</text>
   <text x="454" y="152" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800">15</text>

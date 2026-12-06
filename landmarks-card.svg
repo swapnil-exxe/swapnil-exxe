@@ -35,7 +35,7 @@
   <text x="48" y="141" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">No description provided.</text>
   <rect x="48" y="156" width="72" height="22" rx="11" fill="#0d2f33" stroke="#1f6660" stroke-width="1"/>
   <text x="84.0" y="171" text-anchor="middle" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Python</text>
-  <text x="48" y="199" fill="#64748b" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">★ 0   updated 13h ago</text>
+  <text x="48" y="199" fill="#64748b" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">★ 0   updated 1m ago</text>
   <circle cx="374" cy="156" r="23" fill="none" stroke="#183a3e" stroke-width="7"/>
   <circle cx="374" cy="156" r="23" fill="none" stroke="#3b82f6" stroke-width="7" stroke-dasharray="144.51 144.51" stroke-linecap="round" transform="rotate(-90 374 156)"/>
   <text x="374" y="160" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">100%</text>
