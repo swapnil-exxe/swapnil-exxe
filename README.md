@@ -1,5 +1,7 @@
+<h1 align="center">Hey 👨‍💻 I'm Swapnil</h1>
+
 <p align="center">
-  <img src="./hero-card.svg" width="860" alt="Swapnil Patil (@swapnil-exxe) profile card" />
+  <img src="./banner.png" width="860" alt="Hey, I'm Swapnil" />
 </p>
 
 ## The city I built this year
