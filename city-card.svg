@@ -24,20 +24,21 @@
   <style>
 
     @keyframes rise {
-      0% { opacity: 0; transform: translateY(34px) scaleY(0.08); }
-      70% { opacity: 1; transform: translateY(-2px) scaleY(1.03); }
-      100% { opacity: 1; transform: translateY(0) scaleY(1); }
+      0% { opacity: 0.15; transform: translateY(30px) scaleY(0.06); }
+      18% { opacity: 1; transform: translateY(-2px) scaleY(1.03); }
+      24%, 78% { opacity: 1; transform: translateY(0) scaleY(1); }
+      92%, 100% { opacity: 0.15; transform: translateY(30px) scaleY(0.06); }
     }
     @keyframes beacon {
-      0%, 100% { opacity: 0.4; r: 2.8; }
-      50% { opacity: 1; r: 4.5; }
+      0%, 100% { opacity: 0.35; r: 2.6; }
+      50% { opacity: 1; r: 4.8; }
     }
     .bldg {
       transform-box: fill-box;
       transform-origin: center bottom;
-      animation: rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+      animation: rise 7.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
     }
-    .beacon { animation: beacon 2s ease-in-out infinite; }
+    .beacon { animation: beacon 1.8s ease-in-out infinite; }
     
   </style>
   <rect x="1" y="1" width="858" height="418" rx="18" fill="url(#city-bg)" stroke="url(#city-border)" stroke-width="1.2"/>

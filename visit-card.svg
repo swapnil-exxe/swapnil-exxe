@@ -21,12 +21,21 @@
       <stop offset="100%" stop-color="#060a1a" stop-opacity="0.9"/>
     </linearGradient>
   </defs>
+  <style>
+
+    @keyframes visitGlow { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 1; } }
+    @keyframes visitDot { 0%, 100% { opacity: 0.5; r: 2.5; } 50% { opacity: 1; r: 4; } }
+    .visit-pill { animation: visitGlow 2.8s ease-in-out infinite; }
+    .visit-dot { animation: visitDot 2.2s ease-in-out infinite; }
+    
+  </style>
   <rect x="1" y="1" width="858" height="126" rx="18" fill="url(#visit-bg)" stroke="url(#visit-border)" stroke-width="1.2"/>
   <rect x="1" y="1" width="858" height="126" rx="18" fill="url(#visit-glow)"/>
   <rect x="18" y="18" width="824" height="92" rx="14" fill="url(#visit-inner)" stroke="#283873" stroke-opacity="0.7" stroke-width="1"/>
-  <rect x="290" y="37" width="280" height="54" rx="27" fill="#070c20" stroke="#6366f1" stroke-opacity="0.7" stroke-width="1.2"/>
+  <rect x="290" y="37" width="280" height="54" rx="27" fill="#070c20" stroke="#6366f1" stroke-width="1.4" class="visit-pill"/>
   <circle cx="322" cy="64" r="15" fill="#172047"/>
   <text x="322" y="68" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">G</text>
   <text x="348" y="60" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">GitHub · @swapnil-exxe</text>
   <text x="348" y="77" fill="#cbd5e1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">swapni15x@gmail.com</text>
+  <circle cx="548" cy="64" r="3" fill="#38bdf8" class="visit-dot"/>
 </svg>

@@ -338,20 +338,21 @@ def render_city(contrib):
 
     style = """
     @keyframes rise {
-      0% { opacity: 0; transform: translateY(34px) scaleY(0.08); }
-      70% { opacity: 1; transform: translateY(-2px) scaleY(1.03); }
-      100% { opacity: 1; transform: translateY(0) scaleY(1); }
+      0% { opacity: 0.15; transform: translateY(30px) scaleY(0.06); }
+      18% { opacity: 1; transform: translateY(-2px) scaleY(1.03); }
+      24%, 78% { opacity: 1; transform: translateY(0) scaleY(1); }
+      92%, 100% { opacity: 0.15; transform: translateY(30px) scaleY(0.06); }
     }
     @keyframes beacon {
-      0%, 100% { opacity: 0.4; r: 2.8; }
-      50% { opacity: 1; r: 4.5; }
+      0%, 100% { opacity: 0.35; r: 2.6; }
+      50% { opacity: 1; r: 4.8; }
     }
     .bldg {
       transform-box: fill-box;
       transform-origin: center bottom;
-      animation: rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+      animation: rise 7.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
     }
-    .beacon { animation: beacon 2s ease-in-out infinite; }
+    .beacon { animation: beacon 1.8s ease-in-out infinite; }
     """
 
     first_dt = datetime.strptime(days[0]["date"], "%Y-%m-%d")
@@ -410,9 +411,14 @@ def render_signal(profile, contrib):
     w, h = 860, 226
     uid = "signal"
     style = """
-    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-    @keyframes livePulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
-    .bar-fill { transform-box: fill-box; transform-origin: left center; animation: growBar 1.1s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes growBar {
+      0% { transform: scaleX(0.08); opacity: 0.55; }
+      22% { transform: scaleX(1); opacity: 1; }
+      78% { transform: scaleX(1); opacity: 1; }
+      94%, 100% { transform: scaleX(0.08); opacity: 0.55; }
+    }
+    @keyframes livePulse { 0%, 100% { opacity: 0.35; r: 3; } 50% { opacity: 1; r: 4.5; } }
+    .bar-fill { transform-box: fill-box; transform-origin: left center; animation: growBar 5.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
     .live-dot { animation: livePulse 2s ease-in-out infinite; }
     """
     stats = [
@@ -538,13 +544,21 @@ def render_visit(profile):
     bx = (w - bw) / 2
     by = (h - bh) / 2
 
+    style = """
+    @keyframes visitGlow { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 1; } }
+    @keyframes visitDot { 0%, 100% { opacity: 0.5; r: 2.5; } 50% { opacity: 1; r: 4; } }
+    .visit-pill { animation: visitGlow 2.8s ease-in-out infinite; }
+    .visit-dot { animation: visitDot 2.2s ease-in-out infinite; }
+    """
+
     svg = [
-        card_shell(uid, w, h, inner_rect=True),
-        f'  <rect x="{bx:.0f}" y="{by:.0f}" width="{bw}" height="{bh}" rx="27" fill="#070c20" stroke="#6366f1" stroke-opacity="0.7" stroke-width="1.2"/>',
+        card_shell(uid, w, h, inner_rect=True, extra_style=style),
+        f'  <rect x="{bx:.0f}" y="{by:.0f}" width="{bw}" height="{bh}" rx="27" fill="#070c20" stroke="#6366f1" stroke-width="1.4" class="visit-pill"/>',
         f'  <circle cx="{bx + 32:.0f}" cy="{by + 27:.0f}" r="15" fill="#172047"/>',
         f'  <text x="{bx + 32:.0f}" y="{by + 31:.0f}" text-anchor="middle" fill="#e2e8f0" font-family="{FONT_SANS}" font-size="13" font-weight="700">G</text>',
         f'  <text x="{bx + 58:.0f}" y="{by + 23:.0f}" fill="#38bdf8" font-family="{FONT_SANS}" font-size="11.5" font-weight="700">GitHub · @{username}</text>',
         f'  <text x="{bx + 58:.0f}" y="{by + 40:.0f}" fill="#cbd5e1" font-family="{FONT_MONO}" font-size="11">{email}</text>',
+        f'  <circle cx="{bx + bw - 22:.0f}" cy="{by + 27:.0f}" r="3" fill="#38bdf8" class="visit-dot"/>',
         "</svg>",
     ]
     return "\n".join(svg)
