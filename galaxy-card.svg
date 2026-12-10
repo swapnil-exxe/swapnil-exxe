@@ -34,21 +34,24 @@
   <rect x="1" y="1" width="858" height="358" rx="18" fill="url(#galaxy-glow)"/>
   <text x="34" y="48" fill="#818cf8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2.2">REPO GALAXY</text>
   <text x="34" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">@swapnil-exxe</text>
-  <text x="34" y="108" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">0 stars · 16 repositories · 5 featured</text>
+  <text x="34" y="108" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">0 stars · 17 repositories · 5 featured</text>
   <text x="34" y="130" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Curated projects orbiting in the cosmic stack.</text>
   <text x="34" y="182" fill="#818cf8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">ARMS</text>
   <circle cx="42" cy="206" r="4.5" fill="#facc15"/>
   <text x="56" y="210" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">JavaScript</text>
-  <text x="235" y="210" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">38%</text>
+  <text x="235" y="210" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">35%</text>
   <circle cx="42" cy="230" r="4.5" fill="#38bdf8"/>
   <text x="56" y="234" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python</text>
-  <text x="235" y="234" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">38%</text>
+  <text x="235" y="234" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">35%</text>
   <circle cx="42" cy="254" r="4.5" fill="#60a5fa"/>
   <text x="56" y="258" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">TypeScript</text>
-  <text x="235" y="258" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">19%</text>
+  <text x="235" y="258" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">18%</text>
   <circle cx="42" cy="278" r="4.5" fill="#fb923c"/>
   <text x="56" y="282" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Jupyter Notebook</text>
   <text x="235" y="282" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">6%</text>
+  <circle cx="42" cy="302" r="4.5" fill="#818cf8"/>
+  <text x="56" y="306" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Swift</text>
+  <text x="235" y="306" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">6%</text>
   <g class="galaxy-spin">
     <circle cx="587.2" cy="190.6" r="1.4" fill="#facc15" style="animation: twinkle 2.2s ease-in-out 0.00s infinite;"/>
     <circle cx="577.7" cy="206.2" r="1.9" fill="#38bdf8" style="animation: twinkle 2.7s ease-in-out 0.25s infinite;"/>
