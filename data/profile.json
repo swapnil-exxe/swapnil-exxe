@@ -4,7 +4,7 @@
   "headline": "B.Tech CSE @ SPIT \u00b7 Full-Stack & AI/ML Builder",
   "highlights": "SIH 2025 & 2026 \u00b7 Adobe Hackathon \u00b7 Amazon ML Challenge \u00b7 Oracle AI Certified",
   "email": "swapni15x@gmail.com",
-  "public_repos": 17,
+  "public_repos": 18,
   "followers": 12,
   "total_stars": 0,
   "top_languages": [
@@ -17,15 +17,15 @@
   "language_breakdown": [
     {
       "name": "JavaScript",
-      "pct": 35
+      "pct": 33
     },
     {
       "name": "Python",
-      "pct": 35
+      "pct": 33
     },
     {
       "name": "TypeScript",
-      "pct": 18
+      "pct": 22
     },
     {
       "name": "Jupyter Notebook",
@@ -88,5 +88,5 @@
       "url": "https://github.com/swapnil-exxe/apex-fitness"
     }
   ],
-  "generated_at": "2026-12-20T12:22:24Z"
+  "generated_at": "2026-12-21T15:28:34Z"
 }
